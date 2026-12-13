@@ -7,4 +7,5 @@ const bootstrap = (portalAppHostElement, portalAppSetup, clientServices) => {
     app(portalAppHostElement, messageBus, message, pingButtonLabel);
 };
 
-window.startPlainES6DemoApp = bootstrap;
+// This only works for ES and SystemJS modules
+export const startPlainES6DemoApp = bootstrap;

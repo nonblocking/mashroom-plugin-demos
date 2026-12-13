@@ -4,6 +4,7 @@
     "private": true,
     "homepage": "https://www.mashroom-server.com",
     "license": "MIT",
+    "type": "module",
     "mashroom": {
         "plugins": [
             {
@@ -13,8 +14,9 @@
                 "bootstrap": "startPlainES6DemoApp",
                 "category": "Demo",
                 "resources": {
+                    "moduleSystem": "ESM",
                     "js": [
-                        "bootstrap.mjs"
+                        "bootstrap.js"
                     ],
                     "css": [
                         "style.css"
